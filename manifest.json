@@ -7,7 +7,7 @@
   "theme_color": "#0f172a",
   "icons": [
     {
-      "src": "icon.png",
+      "src": "https://flaticon.com",
       "sizes": "512x512",
       "type": "image/png"
     }
